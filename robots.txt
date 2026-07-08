@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /temp_extract/
+Disallow: /*.docx$
+Disallow: /*.md$
+
+Sitemap: https://www.shanghaijufu.com/sitemap.xml
+
+# 上海巨福进出口有限公司
+# Shanghai Jufu Import & Export Co., Ltd.
+# 专业外标型钢供应商 | International Steel Profile Supplier
