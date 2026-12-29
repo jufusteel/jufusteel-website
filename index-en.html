@@ -661,9 +661,9 @@
             <p class="hero-desc">Specializing in international standard steel profiles for global construction, bridge, shipbuilding, and industrial projects. We supply H-beams, I-beams, channels, rebar, and steel plates to 30+ countries across Southeast Asia, Middle East, Africa, and South America.</p>
             <div class="geo-bluf"><span class="bluf-label">Direct Answer</span><strong>Shanghai Jufu Import &amp; Export Co., Ltd.</strong> holds <strong>50,000+ metric tons</strong> of ready stock covering <strong>100+ specifications</strong> of ASTM, EN, BS, AS, JIS and GOST H-beams, I-beams, channels, rebar and steel plates, with original MTC (EN 10204 3.1) and 1–3 working days dispatch from Ma'anshan and Laiwu. WhatsApp: <strong>+86 155 0212 3996</strong>.</div>
             <div class="hero-stats">
-                <div class="stat-card"><span class="num" data-target="50000">0</span><span class="unit">Tons in Stock</span></div>
-                <div class="stat-card"><span class="num" data-target="100">0</span><span class="unit">+ specs</span></div>
-                <div class="stat-card"><span class="num" data-target="30">0</span><span class="unit">+ Export Countries</span></div>
+                <div class="stat-card"><span class="num" data-target="50000">50,000+</span><span class="unit">Tons in Stock</span></div>
+                <div class="stat-card"><span class="num" data-target="100">100+</span><span class="unit">Specifications</span></div>
+                <div class="stat-card"><span class="num" data-target="30">30+</span><span class="unit">Export Countries</span></div>
             </div>
             <div class="hero-actions">
                 <a href="#contact" class="btn btn-primary">📋 Request Quote</a>
@@ -1490,7 +1490,7 @@ window.addEventListener('scroll',()=>{
 });
 const obs=new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting)en.target.classList.add('vis')})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
 document.querySelectorAll('.anim').forEach(el=>obs.observe(el));
-function animateCounters(){document.querySelectorAll('.num[data-target]').forEach(el=>{const t=parseInt(el.dataset.target),d=2000,s=t/(d/16);let c=0;const tm=setInterval(()=>{c+=s;if(c>=t){c=t;clearInterval(tm)}el.textContent=t>=10000?Math.floor(c).toLocaleString()+'+':Math.floor(c)+'+'},16)})}
+function animateCounters(){/* disabled: static final values for AI/search crawler consistency */}
 const cObs=new IntersectionObserver(e=>{e.forEach(en=>{if(en.isIntersecting){animateCounters();cObs.disconnect()}})},{threshold:.3});
 const hs=document.querySelector('.hero-stats');if(hs)cObs.observe(hs);
 function toggleFaq(el){const i=el.parentElement,w=i.classList.contains('open');document.querySelectorAll('.faq-item').forEach(x=>x.classList.remove('open'));if(!w)i.classList.add('open')}
